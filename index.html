@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Evermark — For the moments that become part of you</title>
+  <meta name="description" content="Evermark is a quiet-luxury concept jewelry storefront centered around The Memory Arc: choose a moment, watch the arc transform into a piece, inspect details in the Light Archive, and preview an engraving or gift note.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231E1511'/%3E%3Cpath d='M82.84 58.8A34 34 0 1 1 79.44 33' fill='none' stroke='%23DCC48C' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M12 70C34 76 60 62 92 40' fill='none' stroke='%23DCC48C' stroke-width='4.2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-nav" href="#app">Skip to content</a>
+
+  <svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true">
+    <defs>
+      <symbol id="arc" viewBox="0 0 100 100">
+        <path d="M82.84 58.8A34 34 0 1 1 79.44 33" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round"/>
+        <path d="M12 70C34 76 60 62 92 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      </symbol>
+      <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#F2DFAC"/>
+        <stop offset=".45" stop-color="#C6A05A"/>
+        <stop offset=".75" stop-color="#A67F3E"/>
+        <stop offset="1" stop-color="#7F5E28"/>
+      </linearGradient>
+      <linearGradient id="gold-bright" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFF2CC"/>
+        <stop offset=".5" stop-color="#DCC48C"/>
+        <stop offset="1" stop-color="#9A763B"/>
+      </linearGradient>
+      <radialGradient id="garnet" cx="35%" cy="32%" r="70%">
+        <stop offset="0" stop-color="#A63244"/>
+        <stop offset=".5" stop-color="#6B1D2A"/>
+        <stop offset="1" stop-color="#350B12"/>
+      </radialGradient>
+      <radialGradient id="box-glow" cx="50%" cy="52%" r="52%">
+        <stop offset="0" stop-color="#FFF0C7" stop-opacity=".42"/>
+        <stop offset=".45" stop-color="#B08A4A" stop-opacity=".16"/>
+        <stop offset="1" stop-color="#1E1511" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+  </svg>
+
+  <div id="chrome-h"></div>
+  <main id="app" tabindex="-1"></main>
+  <div id="chrome-f"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="art.js"></script>
+  <script src="pages.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "evermark-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Evermark — Concept jewelry storefront built for visual storytelling and animation.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
